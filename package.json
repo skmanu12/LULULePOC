@@ -1,0 +1,22 @@
+{
+  "name": "testautomationcypress",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Gyan P Mishra",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "allure-commandline": "^2.33.0",
+    "cypress": "^14.5.4",
+    "cypress-mochawesome-reporter": "^4.0.0",
+    "cypress-terminal-report": "^7.1.0",
+    "cypress-xpath": "^2.0.1",
+    "mochawesome": "^7.1.3",
+    "mochawesome-merge": "^5.0.0",
+    "mochawesome-report-generator": "^6.2.0"
+  }
+}
